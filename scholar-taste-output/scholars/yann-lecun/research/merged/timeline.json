@@ -1,0 +1,17 @@
+[
+  {
+    "type": "derived",
+    "track": "timeline",
+    "title": "Academic timeline: Yann LeCun",
+    "url": "",
+    "source_rank": 3,
+    "notes": "Derived from publication year distribution and topic shifts",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_75a00646",
+    "collected_at": "2026-05-21T10:34:12.708406",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  }
+]

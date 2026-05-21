@@ -1,0 +1,47 @@
+[
+  {
+    "type": "official_page",
+    "track": "first_person",
+    "title": "Google Scholar Profile: Yann LeCun",
+    "url": "https://scholar.google.com/scholar?q=author:Yann LeCun",
+    "source_rank": 4,
+    "notes": "May contain talk announcements, course links",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_456c4205",
+    "collected_at": "2026-05-21T10:34:12.708385",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  },
+  {
+    "type": "official_page",
+    "track": "first_person",
+    "title": "NYU / Meta FAIR Faculty Page: Yann LeCun",
+    "url": "",
+    "source_rank": 2,
+    "notes": "Check NYU / Meta FAIR website for faculty page, course pages, lab page",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_5847a5db",
+    "collected_at": "2026-05-21T10:34:12.708394",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  },
+  {
+    "type": "general_media",
+    "track": "first_person",
+    "title": "YouTube Talks: Yann LeCun",
+    "url": "https://www.youtube.com/results?search_query=Yann LeCun+talk+lecture",
+    "source_rank": 6,
+    "notes": "Search for recorded talks, keynotes, interviews",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_2aa17a57",
+    "collected_at": "2026-05-21T10:34:12.708398",
+    "privacy": "public",
+    "usable_for_claims": false,
+    "audited": true
+  }
+]

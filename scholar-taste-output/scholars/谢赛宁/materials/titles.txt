@@ -1,0 +1,13 @@
+Aggregated Residual Transformations for Deep Neural Networks
+Exploring Simple Siamese Representation Learning
+Masked Autoencoders Are Scalable Vision Learners
+A ConvNet for the 2020s
+Siamese Image Modeling for Self-Supervised Visual Representation Learning
+Momentum Contrast for Unsupervised Visual Representation Learning
+Improved Baselines with Momentum Contrastive Learning
+Benchmarking Neural Network Robustness to Common Corruptions and Perturbations
+Focal Modulation Networks
+Scalable Diffusion Models with Transformers
+Revisiting Weak-to-Strong Generalization
+FlexiViT: One Model for All Patch Sizes
+Designing Network Design Spaces

@@ -1,0 +1,47 @@
+[
+  {
+    "type": "academic_db",
+    "track": "works",
+    "title": "Semantic Scholar: Yann LeCun",
+    "url": "https://api.semanticscholar.org/graph/v1/author/search?query=Yann LeCun",
+    "source_rank": 3,
+    "notes": "Search for author publications via Semantic Scholar API",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_90e1dbeb",
+    "collected_at": "2026-05-21T10:34:12.707766",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  },
+  {
+    "type": "academic_db",
+    "track": "works",
+    "title": "DBLP: Yann LeCun",
+    "url": "https://dblp.org/search?q=Yann LeCun",
+    "source_rank": 3,
+    "notes": "Search for author publications via DBLP",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_103fdd1b",
+    "collected_at": "2026-05-21T10:34:12.708369",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  },
+  {
+    "type": "academic_db",
+    "track": "works",
+    "title": "OpenAlex: Yann LeCun",
+    "url": "https://api.openalex.org/works?search=Yann LeCun",
+    "source_rank": 3,
+    "notes": "Search for author works via OpenAlex API",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_4840cc0a",
+    "collected_at": "2026-05-21T10:34:12.708381",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  }
+]

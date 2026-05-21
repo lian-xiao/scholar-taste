@@ -1,0 +1,11 @@
+{
+  "old_version": "v1",
+  "new_version": "v2",
+  "update_type": "refine",
+  "timestamp": "2026-05-16T16:23:15.540123",
+  "taste_changed": true,
+  "voice_changed": true,
+  "critique_protocol_changed": true,
+  "evidence_changed": true,
+  "sources_added": 8
+}

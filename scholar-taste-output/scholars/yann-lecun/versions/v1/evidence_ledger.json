@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0",
+  "scholar": {
+    "name": "Yann LeCun",
+    "slug": "yann-lecun"
+  },
+  "claims": {
+    "claim_lecun_001": {
+      "claim_id": "claim_lecun_001",
+      "claim": "CNN/LeNet 的卷积、池化设计是从视觉世界的物理结构（局部性、平移不变性）推导而来，体现了 architectural_prior 品位",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_01",
+          "source_type": "paper",
+          "anchor": "Gradient-Based Learning Applied to Document Recognition, Proc. IEEE 1998",
+          "paraphrase": "Convolutional networks combine local receptive fields, shared weights, and spatial subsampling — architectural choices motivated by the structure of natural images",
+          "weight": 0.95
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_002": {
+      "claim_id": "claim_lecun_002",
+      "claim": "Siamese 网络将相似性学习表述为能量函数最小化，体现了 energy_based_formulation 品位",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_02",
+          "source_type": "paper",
+          "anchor": "Learning a Similarity Metric Discriminatively, CVPR 2005",
+          "paraphrase": "A discriminative loss function that minimizes the distance between same-class pairs and maximizes distance between different-class pairs — an energy-based formulation",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_003": {
+      "claim_id": "claim_lecun_003",
+      "claim": "2006 年能量模型教程将分类、回归、排序、密度估计统一到一个数学框架下，体现了 theoretical_unification 和 energy_based_formulation 品位",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_03",
+          "source_type": "paper",
+          "anchor": "A Tutorial on Energy-Based Learning, 2006",
+          "paraphrase": "Unifies many learning methods — supervised, unsupervised, generative — under the energy minimization framework. Classification, regression, ranking, and density estimation are all special cases",
+          "weight": 0.95
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "该教程当时未获主流关注，但其框架如今被对比学习等方向验证",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_004": {
+      "claim_id": "claim_lecun_004",
+      "claim": "Nature 2015 综述将深度学习定义为一个新范式，LeCun 与 Hinton、Bengio 共同塑造了领域的叙事方向，体现了 narrative_building 品位",
+      "claim_type": "expression_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_04",
+          "source_type": "paper",
+          "anchor": "Deep Learning, Nature 2015, 100k+ citations",
+          "paraphrase": "Deep learning is not just another ML algorithm — it is a new paradigm of representation learning through multiple levels of abstraction",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "综述风格，非原创研究工作",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_005": {
+      "claim_id": "claim_lecun_005",
+      "claim": "Wav2Vec 2.0 借鉴 BERT 的 masked prediction 范式但预测的是隐空间的表示（量化后的离散单元），体现了 latent_prediction 和 self_supervised_learning 品位",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_05",
+          "source_type": "paper",
+          "anchor": "Wav2Vec 2.0, NeurIPS 2020",
+          "paraphrase": "Quantizes raw speech into discrete units via contrastive learning, then trains Transformer to predict masked quantized representations — prediction in latent space, not raw signal",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_006": {
+      "claim_id": "claim_lecun_006",
+      "claim": "VICReg 通过方差-不变性-协方差三项正则化防止表示崩溃，替代负样本/动量编码器/大 batch，体现了 mechanism_minimal 和 principled_design 品位",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_06",
+          "source_type": "paper",
+          "anchor": "VICReg, ICLR 2022",
+          "paraphrase": "Three simple regularization terms — variance, invariance, covariance — each with independent mathematical meaning, jointly prevent representation collapse without negative pairs",
+          "weight": 0.95
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_007": {
+      "claim_id": "claim_lecun_007",
+      "claim": "JEPA/I-JEPA 提出在表示空间而非像素空间做预测，认为生成像素浪费容量在不可预测的噪声上，体现了 latent_prediction 品位的最高表达",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_07",
+          "source_type": "paper",
+          "anchor": "I-JEPA, CVPR 2023",
+          "paraphrase": "Instead of predicting raw pixels, predict the representation of masked regions. A generative model that predicts every detail wastes capacity on unpredictable textures. Key argument: predict what is predictable",
+          "weight": 0.95
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "JEPA 架构尚未在类似 LLM 的规模上验证其 scaling 能力",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_008": {
+      "claim_id": "claim_lecun_008",
+      "claim": "LeCun 的立场论文提出六模块智能架构（世界模型 + 感知 + 演员 + 代价 + 记忆 + 配置器），体现了 system_architect 品位——设计完整的智能系统而非单个组件",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_08",
+          "source_type": "paper",
+          "anchor": "A Path Towards Autonomous Machine Intelligence, 2022",
+          "paraphrase": "Proposes a complete architecture with 6 modules: world model, perception, actor, cost, short-term memory, configurator. World model trained via JEPA, does hierarchical planning not token generation",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "系统尚未完整实现，概念架构的验证不足",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_009": {
+      "claim_id": "claim_lecun_009",
+      "claim": "LeCun 偏好范式级问题而非 benchmark 涨点——关心「智能是什么」「正确的学习范式是什么」「通往 AGI 的正路是什么」",
+      "claim_type": "problem_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_research_01",
+          "source_type": "first_person",
+          "anchor": "LeCun 公开演讲与社交媒体言论",
+          "paraphrase": "反复强调 AI 领域需要问「正确的问题」而非追求 benchmark 上的小幅改进；他的研究议程由对智能本质的长期追问驱动",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "基于公开表达的推断，可能有策略性选择",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_010": {
+      "claim_id": "claim_lecun_010",
+      "claim": "「蛋糕比喻」浓缩了 LeCun 对学习范式的价值排序：自监督学习 = 蛋糕本体（最重要），监督学习 = 糖霜（锦上添花），RL = 樱桃（点缀）",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_research_02",
+          "source_type": "first_person",
+          "anchor": "LeCun 多次公开演讲与社交媒体（2016-2025）",
+          "paraphrase": "If intelligence is a cake, the bulk of the cake is unsupervised learning, the icing is supervised learning, and the cherry is reinforcement learning",
+          "weight": 0.95
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "比喻虽然传播广，但可能过度简化了监督学习和 RL 在特定场景中的不可替代性",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_011": {
+      "claim_id": "claim_lecun_011",
+      "claim": "LeCun 认为原则可验证性是最重要的证据类型——VICReg 三项正则各自可独立 on/off 验证，体现了证据品位",
+      "claim_type": "evidence_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_06",
+          "source_type": "paper",
+          "anchor": "VICReg, ICLR 2022, ablation studies",
+          "paraphrase": "Each regularization term (variance, invariance, covariance) is independently motivated and their individual contributions are shown through ablation studies",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_012": {
+      "claim_id": "claim_lecun_012",
+      "claim": "LeCun 不喜欢 LLM 作为 AGI 路径——认为 token-by-token 生成没有世界模型、缺乏规划能力、学不到物理常识",
+      "claim_type": "negative_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_research_03",
+          "source_type": "first_person",
+          "anchor": "A Path Towards Autonomous Machine Intelligence (2022) + 持续公开言论",
+          "paraphrase": "Auto-regressive LLMs are an off-ramp from the path to AGI. They lack world models, planning ability, and physical common sense. Token-by-token generation wastes computation",
+          "weight": 0.95
+        }
+      ],
+      "counter_evidence": [
+        {
+          "source_id": "counter_001",
+          "source_type": "field_evidence",
+          "anchor": "LLM 在代码生成、数学推理、工具使用等方面的显著成功",
+          "paraphrase": "尽管缺乏明确世界模型，LLM 在许多认知任务上展现出 emergent reasoning 能力",
+          "weight": 0.70
+        }
+      ],
+      "confidence": "high",
+      "limitations": "LLM 的实际表现可能超出 LeCun 的理论预期，emergent world model 的存在性正在被研究",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_013": {
+      "claim_id": "claim_lecun_013",
+      "claim": "LeCun 不喜欢强化学习作为主要学习机制——认为样本效率极低，只适合做「锦上添花」",
+      "claim_type": "negative_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_research_02",
+          "source_type": "first_person",
+          "anchor": "蛋糕比喻及其扩展论述",
+          "paraphrase": "Reinforcement learning requires enormous numbers of trials to learn anything; it cannot be the primary mechanism by which intelligent agents learn about the world",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [
+        {
+          "source_id": "counter_002",
+          "source_type": "field_evidence",
+          "anchor": "RLHF 在 LLM 对齐中的关键作用",
+          "paraphrase": "RLHF 证明 RL 在 fine-tuning 和大规模对齐中不可替代",
+          "weight": 0.60
+        }
+      ],
+      "confidence": "high",
+      "limitations": "蛋糕比喻可能低估了 RL 在 fine-tuning 阶段的价值",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_014": {
+      "claim_id": "claim_lecun_014",
+      "claim": "LeCun 不喜欢纯生成模型（GAN/VAE/Diffusion）因为它们在像素空间浪费容量——应该预测表示而非像素",
+      "claim_type": "negative_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_07",
+          "source_type": "paper",
+          "anchor": "JEPA/I-JEPA 论文中的论证",
+          "paraphrase": "Generative models that predict every pixel waste capacity on unpredictable noise. The right approach is to predict in latent representation space",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [
+        {
+          "source_id": "counter_003",
+          "source_type": "field_evidence",
+          "anchor": "Diffusion 模型在图像/视频生成中展现的实用价值",
+          "paraphrase": "尽管浪费容量，Diffusion 模型在实践中极为有效且可控",
+          "weight": 0.60
+        }
+      ],
+      "confidence": "high",
+      "limitations": "实用价值可能使理论浪费成为可接受的代价，尤其在图像/视频生成场景",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_015": {
+      "claim_id": "claim_lecun_015",
+      "claim": "LeCun 在社交媒体上用「类比驱动」的表达方式塑造公众认知——蛋糕比喻、autocomplete on steroids，体现了独特的 voice 特征",
+      "claim_type": "expression_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_expression_01",
+          "source_type": "expression_dna",
+          "anchor": "LeCun Twitter/X 持续言论",
+          "paraphrase": "Uses vivid analogies to simplify complex technical arguments for public discourse; the cake analogy and 'autocomplete on steroids' are iconic",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_016": {
+      "claim_id": "claim_lecun_016",
+      "claim": "LeCun 的学术写作偏好「立场论文」体裁，使用概念架构图而非纯文字来阐述思想，体现了系统架构师思维",
+      "claim_type": "expression_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_08",
+          "source_type": "paper",
+          "anchor": "A Path Towards Autonomous Machine Intelligence, 2022",
+          "paraphrase": "Uses detailed conceptual architecture diagrams (6 modules with interfaces) to convey the system design. Position paper is the primary genre for communicating his vision",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "是否偏好立场论文体裁的推断基于少数样本",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_017": {
+      "claim_id": "claim_lecun_017",
+      "claim": "LeCun 的品位具有强烈的反主流倾向——公开挑战 LLM、RL、生成模型三个主流方向的同时，提出替代方案（JEPA + 世界模型 + 分层规划）",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_research_03",
+          "source_type": "first_person",
+          "anchor": "多项公开言论和立场论文",
+          "paraphrase": "Consistently positions himself against mainstream directions (LLM, RL, generative models) while offering principled alternatives (JEPA, energy-based models, world models)",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "反主流立场可能是真诚的学术信念，也可能有策略性成分（通过争议获得话语权）",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_018": {
+      "claim_id": "claim_lecun_018",
+      "claim": "LeCun 的 cross_modal_thinking 体现在 Wav2Vec（借鉴 NLP 范式给语音）、VICReg（视觉自监督）、JEPA（通用框架）——不受模态限制",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_05",
+          "source_type": "paper",
+          "anchor": "Wav2Vec 2.0, NeurIPS 2020",
+          "paraphrase": "Adopts BERT's masked prediction paradigm from NLP and adapts it for speech by quantizing audio signals — cross-modal transfer of learning paradigms",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_019": {
+      "claim_id": "claim_lecun_019",
+      "claim": "LeCun 的核心学术信念——智能来自预测，信号来自世界本身——自 1980 年代至今贯穿整个学术生涯",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_timeline_01",
+          "source_type": "timeline",
+          "anchor": "从 CNN (1989) 到 JEPA (2023) 的学术轨迹",
+          "paraphrase": "From early work on gradient-based learning (1989) to JEPA (2023), the core belief that prediction is the foundation of intelligence has remained unchanged. Only the mechanism evolved: from architecture design to energy-based formulation to joint-embedding prediction",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "横跨 35 年的信念连续性推断，可能有 hindsight bias",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    },
+    "claim_lecun_020": {
+      "claim_id": "claim_lecun_020",
+      "claim": "LeCun 不喜欢缺乏原则的方法——不接受 'because it works' 作为设计选择的充分依据",
+      "claim_type": "negative_preference",
+      "support": [
+        {
+          "source_id": "src_web_lecun_research_04",
+          "source_type": "first_person",
+          "anchor": "LeCun 多次公开批评 'alchemy' 式的机器学习研究",
+          "paraphrase": "Has repeatedly criticized ML research that lacks theoretical grounding, calling it 'alchemy'; VICReg's design exemplifies his insistence that each component have clear mathematical justification",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "",
+      "created_at": "2026-05-16T17:00:00.000000",
+      "updated_at": "2026-05-16T17:00:00.000000"
+    }
+  }
+}

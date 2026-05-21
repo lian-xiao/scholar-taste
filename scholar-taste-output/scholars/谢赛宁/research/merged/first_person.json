@@ -1,0 +1,47 @@
+[
+  {
+    "type": "official_page",
+    "track": "first_person",
+    "title": "Google Scholar Profile: 谢赛宁",
+    "url": "https://scholar.google.com/scholar?q=author:谢赛宁",
+    "source_rank": 4,
+    "notes": "May contain talk announcements, course links",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_5f08eb3b",
+    "collected_at": "2026-05-21T11:23:55.405758",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  },
+  {
+    "type": "official_page",
+    "track": "first_person",
+    "title": "NYU Faculty Page: 谢赛宁",
+    "url": "",
+    "source_rank": 2,
+    "notes": "Check NYU website for faculty page, course pages, lab page",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_fb5702a3",
+    "collected_at": "2026-05-21T11:23:55.405763",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  },
+  {
+    "type": "general_media",
+    "track": "first_person",
+    "title": "YouTube Talks: 谢赛宁",
+    "url": "https://www.youtube.com/results?search_query=谢赛宁+talk+lecture",
+    "source_rank": 6,
+    "notes": "Search for recorded talks, keynotes, interviews",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_e5f1b038",
+    "collected_at": "2026-05-21T11:23:55.405766",
+    "privacy": "public",
+    "usable_for_claims": false,
+    "audited": true
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "type": "derived",
+    "track": "expression_dna",
+    "title": "Expression DNA from publications: 何恺明",
+    "url": "",
+    "source_rank": 3,
+    "notes": "Derived from title/abstract patterns in collected works",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_c71fc44a",
+    "collected_at": "2026-05-16T16:16:27.005623",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  }
+]

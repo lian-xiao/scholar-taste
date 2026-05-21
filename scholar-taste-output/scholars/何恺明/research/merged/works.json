@@ -1,0 +1,47 @@
+[
+  {
+    "type": "academic_db",
+    "track": "works",
+    "title": "Semantic Scholar: 何恺明",
+    "url": "https://api.semanticscholar.org/graph/v1/author/search?query=何恺明",
+    "source_rank": 3,
+    "notes": "Search for author publications via Semantic Scholar API",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_db64cef7",
+    "collected_at": "2026-05-16T16:16:27.005551",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  },
+  {
+    "type": "academic_db",
+    "track": "works",
+    "title": "DBLP: 何恺明",
+    "url": "https://dblp.org/search?q=何恺明",
+    "source_rank": 3,
+    "notes": "Search for author publications via DBLP",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_6462c1b7",
+    "collected_at": "2026-05-16T16:16:27.005601",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  },
+  {
+    "type": "academic_db",
+    "track": "works",
+    "title": "OpenAlex: 何恺明",
+    "url": "https://api.openalex.org/works?search=何恺明",
+    "source_rank": 3,
+    "notes": "Search for author works via OpenAlex API",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_73dd68c4",
+    "collected_at": "2026-05-16T16:16:27.005610",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  }
+]

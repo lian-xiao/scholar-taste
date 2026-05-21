@@ -1,0 +1,6 @@
+# Runtime has no mandatory third-party dependency for the core scholar workflow.
+#
+# Optional import helpers:
+# pdfplumber>=0.10      # PDF text extraction
+# PyPDF2>=3.0           # PDF fallback
+# python-docx>=1.0      # DOCX text extraction

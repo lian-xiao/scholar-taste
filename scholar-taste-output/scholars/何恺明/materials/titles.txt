@@ -1,0 +1,20 @@
+Deep Residual Learning for Image Recognition
+Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification
+Identity Mappings in Deep Residual Networks
+Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks
+Mask R-CNN
+Focal Loss for Dense Object Detection
+Feature Pyramid Networks for Object Detection
+Non-local Neural Networks
+Group Normalization
+Spatial Pyramid Pooling in Deep Convolutional Networks for Visual Recognition
+Momentum Contrast for Unsupervised Visual Representation Learning
+Improved Baselines with Momentum Contrastive Learning
+Exploring Simple Siamese Representation Learning
+Masked Autoencoders Are Scalable Vision Learners
+Rethinking ImageNet Pre-training
+PointRend: Image Segmentation as Rendering
+TensorMask: A Foundation for Dense Object Segmentation
+Aggregated Residual Transformations for Deep Neural Networks
+Bag of Tricks for Image Classification with Convolutional Neural Networks
+RegNet: Self-Regulated Network for Image Classification

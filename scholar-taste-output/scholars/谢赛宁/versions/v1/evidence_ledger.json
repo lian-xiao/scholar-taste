@@ -1,0 +1,417 @@
+{
+  "schema_version": "1.0",
+  "scholar": {
+    "name": "谢赛宁",
+    "slug": "谢赛宁"
+  },
+  "claims": {
+    "claim_xsn_001": {
+      "claim_id": "claim_xsn_001",
+      "claim": "ResNeXt 通过引入基数作为架构设计的第三个维度，体现了 mechanism_minimal（分组卷积 = 一个维度拆分）和 empirical_rigor（系统比较 depth/width/cardinality trade-off）",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_01",
+          "source_type": "paper",
+          "anchor": "Aggregated Residual Transformations for Deep Neural Networks, CVPR 2017",
+          "paraphrase": "Introduces cardinality as a third dimension beyond depth and width; split-transform-merge strategy with grouped convolutions, systematically compared against alternative scaling methods",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "与何恺明等人合作，品位信号有混叠",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_002": {
+      "claim_id": "claim_xsn_002",
+      "claim": "SimSiam 通过 stop-gradient 证明 SSL 不需要负样本、动量编码器、大 batch，体现了 mechanism_minimal 和 paradigm_challenge 品位的最高表达",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_02",
+          "source_type": "paper",
+          "anchor": "Exploring Simple Siamese Representation Learning, CVPR 2021",
+          "paraphrase": "Systematically removes negative pairs, momentum encoder, and large batch from SSL pipeline; demonstrates stop-gradient alone prevents collapse — 'stop-gradient is all you need'",
+          "weight": 0.95
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_003": {
+      "claim_id": "claim_xsn_003",
+      "claim": "MAE 通过非对称 encoder-decoder 和 75% mask ratio（反直觉的高 mask ratio），利用图像稀疏性使 masked prediction 高效 scalable",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_03",
+          "source_type": "paper",
+          "anchor": "Masked Autoencoders Are Scalable Vision Learners, CVPR 2022",
+          "paraphrase": "Masks 75% of image patches (not 15%), uses asymmetric encoder-decoder where encoder only processes visible patches. Exploits image sparsity — information density is much lower than text",
+          "weight": 0.95
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "与何恺明团队合作，谢赛宁的核心贡献体现在 scalable 设计和 mask ratio 的消融分析",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_004": {
+      "claim_id": "claim_xsn_004",
+      "claim": "ConvNeXt 通过逐步现代化 ResNet-50（借鉴 ViT 训练配方和架构设计），证明 CNN 的劣势来自训练细节而非架构本质，挑战了 Transformer 至上的叙事",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_04",
+          "source_type": "paper",
+          "anchor": "A ConvNet for the 2020s, CVPR 2022",
+          "paraphrase": "Step-by-step modernization of ResNet-50: training recipe, patchify stem, larger kernel, fewer activations, fewer normalization layers. Each step independently ablated. Final model matches Swin Transformer",
+          "weight": 0.95
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_005": {
+      "claim_id": "claim_xsn_005",
+      "claim": "DiT 用 Vision Transformer 替代 U-Net 作为扩散模型的 denoising backbone，通过 scaling 分析证明 Transformer 是扩散模型更 scalable 的选择",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_05",
+          "source_type": "paper",
+          "anchor": "Scalable Diffusion Models with Transformers, ICCV 2023",
+          "paraphrase": "Replaces U-Net with ViT in latent diffusion framework. Systematic comparison of condition injection methods (adaLN is best). Scaling analysis shows larger Transformers consistently improve FID",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_006": {
+      "claim_id": "claim_xsn_006",
+      "claim": "謝赛宁的研究模式是'质疑假设 → 用受控实验拆解 → 提出极简替代方案'——SimSiam 拆 SSL、ConvNeXt 拆 CNN vs Transformer、DiT 拆 Diffusion 架构",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_02",
+          "source_type": "paper",
+          "anchor": "SimSiam (2021)",
+          "paraphrase": "Deconstructs SSL: removes negative pairs (doesn't collapse), removes momentum encoder (doesn't collapse), removes large batch (doesn't collapse) → stop-gradient is enough",
+          "weight": 0.85
+        },
+        {
+          "source_id": "src_web_xsn_04",
+          "source_type": "paper",
+          "anchor": "ConvNeXt (2022)",
+          "paraphrase": "Deconstructs CNN-Transformer gap: isolates training recipe, architecture components, and shows gap is mostly from training details",
+          "weight": 0.85
+        },
+        {
+          "source_id": "src_web_xsn_05",
+          "source_type": "paper",
+          "anchor": "DiT (2023)",
+          "paraphrase": "Deconstructs diffusion architecture: U-Net not necessary, Transformer works better with proper condition injection",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "基于三个案例的模式归纳，样本量有限",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_007": {
+      "claim_id": "claim_xsn_007",
+      "claim": "谢赛宁偏好假设质疑型问题——重新审视已有范式中的默认假设而非寻找全新问题",
+      "claim_type": "problem_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_05_question",
+          "source_type": "works",
+          "anchor": "SimSiam, ConvNeXt, DiT 的问题陈述",
+          "paraphrase": "SimSiam: 'are negative pairs necessary?' ConvNeXt: 'is Transformer architecture inherently better?' DiT: 'is U-Net the optimal diffusion backbone?' — all challenge accepted defaults",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_008": {
+      "claim_id": "claim_xsn_008",
+      "claim": "ConvNeXt 的'逐步现代化'实验设计是谢赛宁 empirical_rigor 品位的标志性产物——每一步只改一个变量，累积效果清晰",
+      "claim_type": "evidence_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_04",
+          "source_type": "paper",
+          "anchor": "ConvNeXt step-by-step modernization table (Table 3)",
+          "paraphrase": "Starting from ResNet-50, each row applies exactly one change: training recipe (+2.2%), patchify stem (+0.5%), larger kernel (+0.5%), etc. Cumulative improvement clearly attributed",
+          "weight": 0.95
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_009": {
+      "claim_id": "claim_xsn_009",
+      "claim": "谢赛宁的证据偏好以受控消融实验为核心——单变量变化、累积效果清晰、每个改动独立验证",
+      "claim_type": "evidence_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_04",
+          "source_type": "paper",
+          "anchor": "ConvNeXt step-by-step modernization",
+          "paraphrase": "One change per row in ablation table. Each change independently validated. No 'trick soup'",
+          "weight": 0.90
+        },
+        {
+          "source_id": "src_web_xsn_02",
+          "source_type": "paper",
+          "anchor": "SimSiam removal experiments",
+          "paraphrase": "Systematically removes each SSL component (negative pairs, momentum encoder, large batch) one at a time, showing none cause collapse",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_010": {
+      "claim_id": "claim_xsn_010",
+      "claim": "谢赛宁信任 scaling 曲线作为关键证据——DiT 的 model size vs FID 曲线、MAE 的 model size vs accuracy 曲线",
+      "claim_type": "evidence_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_05",
+          "source_type": "paper",
+          "anchor": "DiT scaling analysis (Figure 5)",
+          "paraphrase": "Log-scale model size vs FID curve showing consistent improvement as Transformer grows from 33M to 675M parameters",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "基于有限样本的推断",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_011": {
+      "claim_id": "claim_xsn_011",
+      "claim": "谢赛宁不信任 trick soup——多组件堆砌而无消融的方法。ConvNeXt 的逐步现代化直接反对这种模式",
+      "claim_type": "negative_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_04",
+          "source_type": "paper",
+          "anchor": "ConvNeXt design methodology",
+          "paraphrase": "Instead of proposing a new architecture with many novel components, we methodically modernize a standard ResNet one step at a time, isolating each change's contribution",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_012": {
+      "claim_id": "claim_xsn_012",
+      "claim": "谢赛宁不喜欢未经检验的假设——SimSiam 的动力是质疑 SSL 领域的'常识'（负样本、动量编码器是 SSL 的必要组件）",
+      "claim_type": "negative_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_02",
+          "source_type": "paper",
+          "anchor": "SimSiam abstract and introduction",
+          "paraphrase": "Our exploration shows that negative pairs, momentum encoders, and large batches — accepted as necessary for SSL — are in fact not necessary. Stop-gradient alone suffices",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_013": {
+      "claim_id": "claim_xsn_013",
+      "claim": "谢赛宁不在意范式忠诚——ConvNeXt 融合 CNN 和 ViT 设计，DiT 用 Transformer 替代 U-Net，不忠于单一范式",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_04",
+          "source_type": "paper",
+          "anchor": "ConvNeXt, DiT",
+          "paraphrase": "ConvNeXt borrows ViT training recipes for CNNs; DiT uses ViT architecture in diffusion models. Design choices guided by experimental evidence, not paradigm loyalty",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_014": {
+      "claim_id": "claim_xsn_014",
+      "claim": "谢赛宁的标题从方法名驱动（ResNeXt/SimSiam/MAE，继承何恺明）演化为范式挑战式/功能声明式（A ConvNet for the 2020s, Scalable Diffusion Models with Transformers）",
+      "claim_type": "expression_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_expression_01",
+          "source_type": "expression_dna",
+          "anchor": "标题演化轨迹",
+          "paraphrase": "Early: MethodName format; Recent: argument/paradigm-challenge format. Reflects transition from executor to agenda-setter",
+          "weight": 0.80
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "基于有限样本的推断",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_015": {
+      "claim_id": "claim_xsn_015",
+      "claim": "谢赛宁的学术写作以消融表格为论证主干——论文是他'实验日志的公开版本'，方法部分的结构化表格是核心",
+      "claim_type": "expression_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_04",
+          "source_type": "paper",
+          "anchor": "ConvNeXt 的逐步现代化表格结构",
+          "paraphrase": "The paper's core argument is presented through structured ablation tables; each row is one design change with its independent contribution",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_016": {
+      "claim_id": "claim_xsn_016",
+      "claim": "谢赛宁的 Insight 产生模式是'实验驱动的 insight 发现'——通过拆解复杂系统，用实验逐一检验每个组件，反向发现真正的核心机制",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_02",
+          "source_type": "paper",
+          "anchor": "SimSiam exploration methodology",
+          "paraphrase": "Rather than hypothesizing what might cause collapse and designing a mechanism to prevent it, we systematically remove each component and observe — discovering that stop-gradient alone is sufficient",
+          "weight": 0.90
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "实验驱动模式在需要理论先导的问题上可能受限",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_017": {
+      "claim_id": "claim_xsn_017",
+      "claim": "谢赛宁偏好可扩展的设计——MAE 的不对称架构（3× 训练加速）、DiT 的 Transformer backbone scaling、FlexiViT 的一个模型覆盖所有 patch size",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_03",
+          "source_type": "paper",
+          "anchor": "MAE efficiency design",
+          "paraphrase": "Asymmetric design: encoder only sees 25% of patches → 3× training speedup; lightweight decoder reconstructs all",
+          "weight": 0.85
+        },
+        {
+          "source_id": "src_web_xsn_05",
+          "source_type": "paper",
+          "anchor": "DiT scaling analysis",
+          "paraphrase": "Transformer backbone for diffusion models continues to improve with scale, unlike U-Net which plateaus",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_018": {
+      "claim_id": "claim_xsn_018",
+      "claim": "RegNet 的'设计空间而非单个架构'方法论体现了谢赛宁的 systematic_design 品位——探索整个设计空间的规律而非局部最优",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_06",
+          "source_type": "paper",
+          "anchor": "Designing Network Design Spaces, CVPR 2020",
+          "paraphrase": "Instead of searching for a single best architecture, progressively constrain the design space to discover general principles: network width and depth should grow with specific quantized ratios",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "与 Ilija Radosavovic、Piotr Dollár 等人合作",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_019": {
+      "claim_id": "claim_xsn_019",
+      "claim": "谢赛宁继承并发展了何恺明的 mechanism_minimal 品位，但加入了独特的 paradigm_challenge 和 empirical_rigor 维度",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_timeline_01",
+          "source_type": "timeline",
+          "anchor": "从 FAIR 到 NYU 的学术轨迹",
+          "paraphrase": "At FAIR (ResNeXt, MoCo, MAE): inherited He's minimalist mechanism design. At NYU (ConvNeXt, DiT): developed own voice — challenging paradigms through systematic experimentation",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "基于学术轨迹推断，可能有 narrative bias",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    },
+    "claim_xsn_020": {
+      "claim_id": "claim_xsn_020",
+      "claim": "谢赛宁的论文角色定位是'发现者'而非'发明者'——'We explore...' 而非 'We propose a novel...'，论证核心是'我们发现了什么'而非'我们创造了什么'",
+      "claim_type": "expression_preference",
+      "support": [
+        {
+          "source_id": "src_web_xsn_expression_02",
+          "source_type": "expression_dna",
+          "anchor": "论文开场句式分析",
+          "paraphrase": "Abstracts begin with 'We explore...' or 'This paper shows that...' rather than 'We propose a novel...' — positioning as discoverer, not inventor",
+          "weight": 0.80
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "基于有限样本的推断",
+      "created_at": "2026-05-16T18:00:00.000000",
+      "updated_at": "2026-05-16T18:00:00.000000"
+    }
+  }
+}

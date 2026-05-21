@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "artifacts": {
+    "combined_skill": "SKILL.md",
+    "taste": "taste.md",
+    "voice": "voice.md",
+    "critique_protocol": "critique_protocol.md",
+    "sources": "sources.jsonl",
+    "evidence_ledger": "evidence_ledger.json"
+  },
+  "quality": {
+    "source_grounding": "warn",
+    "voice_grounding": "warn",
+    "taste_specificity": "warn",
+    "copyright_safety": "pass"
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "type": "academic_db",
+    "track": "works",
+    "title": "Semantic Scholar: 谢赛宁",
+    "url": "https://api.semanticscholar.org/graph/v1/author/search?query=谢赛宁",
+    "source_rank": 3,
+    "notes": "Search for author publications via Semantic Scholar API",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_ee78170b",
+    "collected_at": "2026-05-21T11:23:55.405700",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  },
+  {
+    "type": "academic_db",
+    "track": "works",
+    "title": "DBLP: 谢赛宁",
+    "url": "https://dblp.org/search?q=谢赛宁",
+    "source_rank": 3,
+    "notes": "Search for author publications via DBLP",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_873e3c17",
+    "collected_at": "2026-05-21T11:23:55.405746",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  },
+  {
+    "type": "academic_db",
+    "track": "works",
+    "title": "OpenAlex: 谢赛宁",
+    "url": "https://api.openalex.org/works?search=谢赛宁",
+    "source_rank": 3,
+    "notes": "Search for author works via OpenAlex API",
+    "local_path": "",
+    "date": "",
+    "source_id": "src_674dac40",
+    "collected_at": "2026-05-21T11:23:55.405755",
+    "privacy": "public",
+    "usable_for_claims": true,
+    "audited": true
+  }
+]

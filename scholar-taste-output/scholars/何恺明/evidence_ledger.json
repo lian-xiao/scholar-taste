@@ -1,0 +1,431 @@
+{
+  "claims": {
+    "claim_resnet_001": {
+      "claim_id": "claim_resnet_001",
+      "claim": "ResNet 通过恒等跳跃连接（identity skip connection）解决了深层网络的退化问题，体现了 mechanism_minimal 品位",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_resnet",
+          "source_type": "paper",
+          "anchor": "CVPR 2016, 200k+ citations",
+          "paraphrase": "Deep Residual Learning for Image Recognition, 核心公式 y = F(x) + x",
+          "weight": 0.95
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_faster_rcnn_002": {
+      "claim_id": "claim_faster_rcnn_002",
+      "claim": "Faster R-CNN 通过共享卷积特征实现 region proposal，将检测 pipeline 统一为端到端网络",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_faster_rcnn",
+          "source_type": "paper",
+          "anchor": "NeurIPS 2015",
+          "paraphrase": "Region Proposal Network shares full-image convolutional features with the detection network",
+          "weight": 0.9
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_mask_rcnn_003": {
+      "claim_id": "claim_mask_rcnn_003",
+      "claim": "Mask R-CNN 在 Faster R-CNN 上加一个并行的 mask 分支，RoIAlign 解决了几像素的对齐问题",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_mask_rcnn",
+          "source_type": "paper",
+          "anchor": "ICCV 2017",
+          "paraphrase": "adds a branch for predicting an object mask in parallel with the existing branch for bounding box recognition",
+          "weight": 0.9
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_focal_loss_004": {
+      "claim_id": "claim_focal_loss_004",
+      "claim": "Focal Loss 只通过 reshape 交叉熵 loss 解决了单阶段检测器的类别不平衡问题，体现 mechanism_minimal 和 counterintuitive",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_focal_loss",
+          "source_type": "paper",
+          "anchor": "ICCV 2017",
+          "paraphrase": "FL(p_t) = -(1-p_t)^γ log(p_t), addresses class imbalance by reshaping the loss function",
+          "weight": 0.9
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_group_norm_005": {
+      "claim_id": "claim_group_norm_005",
+      "claim": "Group Normalization 通过沿 channel 维度分组归一化，解决了 BN 在小 batch 下失效的问题",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_group_norm",
+          "source_type": "paper",
+          "anchor": "ECCV 2018",
+          "paraphrase": "GN divides channels into groups and computes within each group the mean and variance for normalization",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_nonlocal_006": {
+      "claim_id": "claim_nonlocal_006",
+      "claim": "Non-local Neural Networks 将 NLP 的 self-attention 引入 CV，早于 Vision Transformer",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_nonlocal",
+          "source_type": "paper",
+          "anchor": "CVPR 2018",
+          "paraphrase": "non-local operation computes the response at a position as a weighted sum of the features at all positions",
+          "weight": 0.8
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_moco_007": {
+      "claim_id": "claim_moco_007",
+      "claim": "MoCo 通过队列+动量编码器将对比学习从大 batch 问题转化为大字典问题",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_moco",
+          "source_type": "paper",
+          "anchor": "CVPR 2020",
+          "paraphrase": "builds a dynamic dictionary with a queue and a moving-averaged encoder",
+          "weight": 0.9
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_simsiam_008": {
+      "claim_id": "claim_simsiam_008",
+      "claim": "SimSiam 证明 stop-gradient 是防止 Siamese 网络崩溃的唯一必要条件，体现极致的 mechanism_minimal",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_simsiam",
+          "source_type": "paper",
+          "anchor": "CVPR 2021",
+          "paraphrase": "stop-gradient operation plays an essential role in preventing collapsing",
+          "weight": 0.9
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_mae_009": {
+      "claim_id": "claim_mae_009",
+      "claim": "MAE 通过 mask 75% 图像 patch（远高于 BERT 的 15%）和非对称 encoder-decoder 实现高效视觉预训练",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_mae",
+          "source_type": "paper",
+          "anchor": "CVPR 2022",
+          "paraphrase": "masks random patches of the input image and reconstructs the missing pixels",
+          "weight": 0.9
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_resnext_010": {
+      "claim_id": "claim_resnext_010",
+      "claim": "ResNeXt 用分组卷积（cardinality）作为新维度扩展网络，统一了 Inception 和 ResNet 的设计哲学",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_resnext",
+          "source_type": "paper",
+          "anchor": "CVPR 2017",
+          "paraphrase": "split-transform-merge strategy with grouped convolutions",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_problem_011": {
+      "claim_id": "claim_problem_011",
+      "claim": "偏好领域级瓶颈问题——被广泛感知、解决后能 unlock 下游进展的问题",
+      "claim_type": "problem_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_resnet",
+          "source_type": "paper",
+          "anchor": "ResNet degradation problem",
+          "paraphrase": "deeper networks suffer from degradation, which is not caused by overfitting",
+          "weight": 0.9
+        },
+        {
+          "source_id": "src_web_s2_focal_loss",
+          "source_type": "paper",
+          "anchor": "Focal Loss class imbalance",
+          "paraphrase": "extreme foreground-background class imbalance during training of dense detectors",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_problem_012": {
+      "claim_id": "claim_problem_012",
+      "claim": "回避纯 benchmark 涨点问题、需要大量 trick 堆叠的问题、问题定义不清晰的问题",
+      "claim_type": "problem_preference",
+      "support": [
+        {
+          "source_id": "src_web_inferred",
+          "source_type": "inferred",
+          "anchor": "全部代表作特征",
+          "paraphrase": "所有高影响力工作都解决领域级瓶颈，没有一篇是纯 benchmark 涨点",
+          "weight": 0.7
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "基于'他做了什么'的反推，缺乏直接证据",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_insight_013": {
+      "claim_id": "claim_insight_013",
+      "claim": "主导品位为 mechanism_minimal：持续设计概念上最简单的机制来移除领域瓶颈",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_resnet",
+          "source_type": "paper",
+          "anchor": "ResNet, Faster R-CNN, Mask R-CNN, Focal Loss, GN, MoCo, SimSiam, MAE",
+          "paraphrase": "10+篇代表作均体现此模式：核心机制可用1-3句话描述",
+          "weight": 0.95
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_insight_014": {
+      "claim_id": "claim_insight_014",
+      "claim": "次级品位为 counterintuitive：多次做出挑战领域共识的反直觉选择",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_mae",
+          "source_type": "paper",
+          "anchor": "MAE mask 75%",
+          "paraphrase": "masking 75% of patches vs BERT's 15%",
+          "weight": 0.85
+        },
+        {
+          "source_id": "src_web_s2_simsiam",
+          "source_type": "paper",
+          "anchor": "SimSiam no negative pairs",
+          "paraphrase": "simple Siamese networks can learn meaningful representations without negative pairs",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_insight_015": {
+      "claim_id": "claim_insight_015",
+      "claim": "次级品位为 problem_simplification：擅长将问题重新表述为更简单的形式",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_resnet",
+          "source_type": "paper",
+          "anchor": "ResNet reformulation",
+          "paraphrase": "reformulate learning H(x) as learning residual F(x)=H(x)-x",
+          "weight": 0.9
+        },
+        {
+          "source_id": "src_web_s2_moco",
+          "source_type": "paper",
+          "anchor": "MoCo reformulation",
+          "paraphrase": "reformulate contrastive learning as dictionary look-up",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_evidence_016": {
+      "claim_id": "claim_evidence_016",
+      "claim": "信任严格消融实验、受控对比、多数据集验证、概念验证实验、简单 baseline 优先",
+      "claim_type": "evidence_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_resnet",
+          "source_type": "paper",
+          "anchor": "ResNet ablation",
+          "paraphrase": "extensive ablation experiments on skip connection variants, ImageNet/CIFAR/COCO validation",
+          "weight": 0.9
+        },
+        {
+          "source_id": "src_web_s2_simsiam",
+          "source_type": "paper",
+          "anchor": "SimSiam hypothesis testing",
+          "paraphrase": "series of experiments proving stop-gradient is the only necessary condition",
+          "weight": 0.9
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_expression_017": {
+      "claim_id": "claim_expression_017",
+      "claim": "偏好简洁描述性标题、1-2行核心公式、自明的 Figure 1、去修辞化的写作风格",
+      "claim_type": "expression_preference",
+      "support": [
+        {
+          "source_id": "src_web_s2_resnet",
+          "source_type": "paper",
+          "anchor": "ResNet title and formula",
+          "paraphrase": "Deep Residual Learning for Image Recognition, y = F(x) + x",
+          "weight": 0.9
+        },
+        {
+          "source_id": "src_web_s2_mae",
+          "source_type": "paper",
+          "anchor": "MAE title",
+          "paraphrase": "Masked Autoencoders Are Scalable Vision Learners (陈述句，无冒号分隔)",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "high",
+      "limitations": "",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_evolution_018": {
+      "claim_id": "claim_evolution_018",
+      "claim": "品位从'让深度网络 work'演化为'让视觉系统更简单'，但 mechanism_minimal 核心从未改变",
+      "claim_type": "insight_preference",
+      "support": [
+        {
+          "source_id": "src_web_inferred",
+          "source_type": "inferred",
+          "anchor": "2014-2024 工作演化",
+          "paraphrase": "从 ResNet/Faster R-CNN 到 SimSiam/MAE，机制越来越简单，概念越来越纯粹",
+          "weight": 0.8
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "演化推断基于发表记录，缺乏一手确认",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_negative_019": {
+      "claim_id": "claim_negative_019",
+      "claim": "不喜欢 trick soup、不必要的复杂度、缺乏消融实验的工作、过度数学形式化、脱离实际的纯理论",
+      "claim_type": "negative_preference",
+      "support": [
+        {
+          "source_id": "src_web_inferred",
+          "source_type": "inferred",
+          "anchor": "全部代表作特征",
+          "paraphrase": "所有工作都有严格消融实验、简单机制、实验驱动",
+          "weight": 0.7
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "基于'他做了什么'的反推，缺乏直接批评证据",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    },
+    "claim_voice_020": {
+      "claim_id": "claim_voice_020",
+      "claim": "何恺明的学术表达极简、清晰、去修辞化，不使用 novel/state-of-the-art/first 等词，公式即论证",
+      "claim_type": "voice",
+      "support": [
+        {
+          "source_id": "src_web_s2_resnet",
+          "source_type": "paper",
+          "anchor": "ResNet writing style",
+          "paraphrase": "we address the degradation problem by introducing a deep residual learning framework",
+          "weight": 0.85
+        },
+        {
+          "source_id": "src_web_s2_mae",
+          "source_type": "paper",
+          "anchor": "MAE writing style",
+          "paraphrase": "陈述句标题，简洁方法描述，消融实验驱动叙事",
+          "weight": 0.85
+        }
+      ],
+      "counter_evidence": [],
+      "confidence": "medium",
+      "limitations": "缺乏一手访谈/讲座材料，voice分析主要基于论文文本",
+      "created_at": "2026-05-16T16:00:00.000000",
+      "updated_at": "2026-05-16T16:00:00.000000"
+    }
+  },
+  "metadata": {
+    "created_at": "2026-05-16T16:00:00.000000",
+    "updated_at": "2026-05-16T16:00:00.000000",
+    "total_claims": 20
+  }
+}
